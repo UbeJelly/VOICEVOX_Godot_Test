@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bh01samlvxmai"]
+
+[ext_resource type="Script" uid="uid://byp7shgpp63eb" path="res://Example 1 - Basic TTS.gd" id="1_uilh4"]
+
+[node name="Example 1 - Basic TTS" type="Node" unique_id=1955644157]
+script = ExtResource("1_uilh4")

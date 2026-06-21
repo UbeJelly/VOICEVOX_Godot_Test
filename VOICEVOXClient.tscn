@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://o0f3vlqumdgi"]
+
+[ext_resource type="Script" uid="uid://bs4e36bw72u8q" path="res://VOICEVOXClient.gd" id="1_qotf4"]
+
+[node name="VOICEVOXClient" type="HTTPRequest" unique_id=280735175]
+script = ExtResource("1_qotf4")
+print_data = false
+print_result = false
+print_response = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=192718639]
+
+[connection signal="request_completed" from="." to="." method="_on_request_completed"]
